@@ -1,6 +1,6 @@
 # Rendering
 
-The render loop contains all functions that should run every frame. 
+The `animationLoop` contains all functions that should run every frame. 
 
 ```js
 function AnimationLoop(timestamp) {
